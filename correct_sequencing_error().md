@@ -1,0 +1,1 @@
+This function is exploring a given subgraph with the aim of correcting random sequencing errors.
