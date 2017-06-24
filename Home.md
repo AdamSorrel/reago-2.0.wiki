@@ -10,4 +10,4 @@ Reago is an assembly program developed specifically for assembly of ribosomal RN
 
 #### Analysing ReadJoiner subgraphs
 
-##### correct_sequencing_error()
+##### [correct_sequencing_error()](https://github.com/AdamSorrel/reago-2.0/wiki/correct_sequencing_error())
